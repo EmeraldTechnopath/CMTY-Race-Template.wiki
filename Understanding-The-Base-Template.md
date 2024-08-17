@@ -1,1 +1,1 @@
-wip
+[wip](https://wiki.bg3.community/en/Tutorials/Races/Creating-A-Basic-Race-Mod)
